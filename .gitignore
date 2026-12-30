@@ -1,0 +1,12 @@
+/build/
+/out/
+/exports/
+*.class
+*.log
+.cinders-*
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+hs_err_pid*
